@@ -1,5 +1,5 @@
 
-la creacion de este codigo es para identificar y consolidar lo aprendido , durante el curso  
+**la creacion de este codigo es para identificar y consolidar lo aprendido , durante el curso  **
 # Problema 3 reabastecimiento de inventario 
 #===================================================
 # Programa : reabastecimiento de inventario
